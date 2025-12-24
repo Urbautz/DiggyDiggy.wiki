@@ -13,7 +13,10 @@ All ideas and concepts are human, no "Make me an incremental game".
 
 ## Which AI?
 I started out using ChatGPT 5o from Github, but came quickly into limits what it can do.
+
 Since then i use Claude (Sonnet 4.5).
+
 Code Reviews are done by Gemini 3.0.
+
 Pictures (when not just an emoji) are done by Leonardo.ai
 
