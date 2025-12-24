@@ -1,4 +1,3 @@
-# Goal of Diggi Diggi Dwarf
 Your goal is to help the dwarfs to dig as far down as they can.
 
 There is "final" dept to reach, the limit is just what your hardware could handle as big as numbers can go.
