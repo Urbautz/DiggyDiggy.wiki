@@ -2,6 +2,6 @@ _Welcome to the DiggyDiggyDwarf wiki!_
 
 This comprehensive Guide will lead you trough the game as you dwarfs dig deeper!
 
-* [[Goal-of-Diggi-Diggi-Dwarf|The Goal of the Game]]
+* [[Goal of Diggi Diggi Dwarf|The-Goal-of-the-Game]]
 * [[AI-Disclosure]]
 * [[Materials|Materials]]
