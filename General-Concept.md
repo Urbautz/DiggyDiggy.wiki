@@ -5,4 +5,5 @@ There is "final" dept to reach, the limit is just what your hardware could handl
 Which should take years!
 
 Hire more dwarf, level them up, give them better tools just to achieve one mission:
+
 **Dig Down!**
