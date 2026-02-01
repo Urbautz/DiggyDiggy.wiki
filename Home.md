@@ -7,6 +7,7 @@ This comprehensive Guide will lead you trough the game as you dwarfs dig deeper!
 * [[Materials]]
 * [[Money]]
 * [[Selling]]
+* [[Masonry]]
 * [[Your Dwarfs]]
 * [[Tools]]
 * [[Research]]
@@ -14,3 +15,4 @@ This comprehensive Guide will lead you trough the game as you dwarfs dig deeper!
 * [[Forge]]
 * [[Gems]]
 * [[Automation]]
+* [[Zentrifuge]]
