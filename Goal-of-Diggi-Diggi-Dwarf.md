@@ -5,3 +5,5 @@ Which should take years!
 
 Hire more dwarf, level them up, give them better tools just to achieve one mission:
 ## Dwarfs go down, numbers go up!
+
+[[AI-Disclosure]]
